@@ -7,7 +7,7 @@ import pressFeatured from "@/assets/featured.webp";
 import pressVoice from "@/assets/voice.jpeg";
 import pressYglf from "@/assets/yglf.avif";
 import dasmoreUrl from "@/assets/dasmore.png";
-import dredgeUrl from "@/assets/dredge.png";
+import dredgeUrl from "@/assets/dredge-orange.png";
 import grwbUrl from "@/assets/grwb.png";
 import inkdUrl from "@/assets/inkd.png";
 import sardineUrl from "@/assets/sardinepay.png";
